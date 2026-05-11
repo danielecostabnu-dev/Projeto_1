@@ -1,0 +1,21 @@
+{
+  "name": "projeto_1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielecostabnu-dev/Projeto_1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/danielecostabnu-dev/Projeto_1/issues"
+  },
+  "homepage": "https://github.com/danielecostabnu-dev/Projeto_1#readme"
+}
